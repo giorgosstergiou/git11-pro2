@@ -6,8 +6,7 @@ public class Main {
         System.out.println("Welcome to Java programming");
         System.out.println("Join us and learn Java programming");
     }
-    public stativ int add(int a, int b){
-return a+b;
-        
+    public static int add(int a, int b){
+        return a+b;
     }
 }
